@@ -57,11 +57,10 @@
                 $linha = $query->fetch(PDO::FETCH_ASSOC);
                 $cliente = new cliente();
                 $cliente->setId($linha['id_cliente']);
-                $cliente->setCnpj($linha['nome']);
-                $cliente->setRazaoSocial($linha['cpf']);
+                $cliente->setNome($linha['nome']);
+                $cliente->setCpf($linha['cpf']);
                 $cliente->setEmail($linha['email']);
                 $cliente->setTelefone($linha['telefone']);
-
                 return $cliente;
             }
             catch(PDOException $e) {

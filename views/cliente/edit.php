@@ -271,7 +271,7 @@
                         </p>
                         <p class="form-group">
                             <label for="nome">Nome</label>
-                            <input type="text" name="nome" class="form-control" value="<?= $cliente->getNomej() ?>">
+                            <input type="text" name="nome" class="form-control" value="<?= $cliente->getNome() ?>">
                         </p>
                         <p class="form-group">
                             <label for="email">E-mail</label>
