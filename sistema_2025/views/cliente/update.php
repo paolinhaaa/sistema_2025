@@ -1,17 +1,17 @@
 <?php
     require "../../autoload.php";
 
-    // Construir o objeto do Fornecedor
-    $fornecedor = new Cliente();
-    $fornecedor->setNome($_POST['nome']);
-    $fornecedor->setCpf($_POST['cpf']);
-    $fornecedor->setEmail($_POST['email']);
-    $fornecedor->setTelefone($_POST['telefone']);
-    $fornecedor->setId($_POST['id']);
+    // Construir o objeto do cliente
+    $cliente = new Cliente();
+    $cliente->setNome($_POST['nome']);
+    $cliente->setCpf($_POST['cpf']);
+    $cliente->setEmail($_POST['email']);
+    $cliente->setTelefone($_POST['telefone']);
+    $cliente->setId($_POST['id']);
 
     // Atualizar registro no Banco de Dados
-    $dao = new FornecedorDAO();
-    $dao->update($fornecedor);
+    $dao = new ClienteDAO();
+    $dao->update($cliente);
 
     // Redirecionar para o index (Comentar quando não funcionar)
     header('Location: index.php');

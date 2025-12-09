@@ -79,7 +79,7 @@
                 $query->bindValue(':c',$cliente->getCpf(), PDO::PARAM_STR);
                 $query->bindValue(':e',$cliente->getEmail(), PDO::PARAM_STR);
                 $query->bindValue(':t',$cliente->getTelefone(), PDO::PARAM_STR);
-                $query->bindValue(':i',$cliente>getId(), PDO::PARAM_INT);
+                $query->bindValue(':i',$cliente->getId(), PDO::PARAM_INT);
 
                 if(!$query->execute())
                     print_r($query->errorInfo());
